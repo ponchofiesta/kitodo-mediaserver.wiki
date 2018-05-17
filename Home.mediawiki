@@ -1,0 +1,9 @@
+Welcome to the kitodo-mediaserver wiki!
+
+* [[Installation]]
+** [[Install manually]]
+** [[Install using Docker]]
+** [[Install from source]]
+** [[Configuration file]]
+* [[Usage Guide]]
+* [[Developer Guide]]

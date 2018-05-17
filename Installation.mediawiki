@@ -1,0 +1,8 @@
+Kitodo Mediaserver is a Java application containing three applications:
+* Importer: A command line tool for importing Kitodo Production works into Mediaserver
+* Fileserver: A Tomcat servlet serving the derivative images
+* UI: An optional Tomcat servlet giving a web interface to control some Mediaserver functionality
+
+You can install and run the Mediaserver in different ways. Here are two options:
+* [[Install manually]]
+* [[Install using Docker]]
